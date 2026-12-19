@@ -1,2 +1,2 @@
 # sequencing-goals
-Reference implementation for "Sequencing Goals under Capacity-Constrained Prerequisite Building".
+Reference implementation for "Sequencing Mandatory Goals with Capacity-Constrained Prerequisite Acquisition and Liquidity Floors".
